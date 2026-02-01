@@ -9,7 +9,7 @@ import {
   DialogTitle,
   DialogDescription,
 } from "@/components/ui/dialog";
-import { HelpCircle, Clock, DollarSign, Grid3X3, ClipboardList, FileText, Lightbulb, Target } from "lucide-react";
+import { HelpCircle, Clock, DollarSign, Grid3X3, ClipboardList, FileText, Lightbulb, Target, Sparkles } from "lucide-react";
 
 const steps = [
   {
@@ -85,7 +85,8 @@ export function HelpButton() {
 
           <div className="overflow-y-auto flex-1 -mx-6 px-6 space-y-4 py-4">
             <div className="rounded-lg bg-gradient-to-br from-emerald-50 to-slate-50 dark:from-emerald-950/40 dark:to-slate-950/40 border border-emerald-200 dark:border-emerald-800 p-5 space-y-3">
-              <h3 className="font-semibold text-emerald-900 dark:text-emerald-100">
+              <h3 className="font-semibold text-emerald-900 dark:text-emerald-100 flex items-center gap-2">
+                <Sparkles className="h-4 w-4" />
                 Breaking the Owner&apos;s Trap
               </h3>
               <p className="text-sm text-emerald-800 dark:text-emerald-200">
